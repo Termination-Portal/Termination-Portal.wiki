@@ -1,0 +1,1 @@
+The complexity wiki has been moved to the [complexity competition](http://cl-informatik.uibk.ac.at/users/georg/cbr/competition/) at the University of Innsbruck.

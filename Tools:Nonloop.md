@@ -1,0 +1,1 @@
+Proves non-termination of string rewriting, by searching for patterns in derivations. Can handle non-looping non-termination.

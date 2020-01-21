@@ -1,0 +1,1 @@
+CeTA maintains a [list of supported techniques](http://cl-informatik.uibk.ac.at/software/ceta/#introduction), moreover also the [differences between the various CeTA versions](http://cl-informatik.uibk.ac.at/software/ceta/versions.php) are described.

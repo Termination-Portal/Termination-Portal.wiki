@@ -1,0 +1,1 @@
+**Welcome to *Termination-Portal.org*!** We hope you will contribute much and well. You will probably want to read the [help pages](Help:Contents "wikilink"). Again, welcome and have fun! [Fuhs](User:Fuhs "wikilink") 13:46, 13 May 2009 (UTC)

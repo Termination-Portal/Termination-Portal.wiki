@@ -1,0 +1,1 @@
+[<http://imada.sdu.dk/~petersk/petersk_floc2010.jpg>](http://imada.sdu.dk/~petersk/)

@@ -1,0 +1,1 @@
+[<http://verify.rwth-aachen.de/otto/otto.jpg>](http://verify.rwth-aachen.de/otto/)

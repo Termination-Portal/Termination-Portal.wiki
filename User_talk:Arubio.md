@@ -1,0 +1,1 @@
+**Welcome to *Termination-Portal.org*!** We hope you will contribute much and well. You will probably want to read the [help pages](Help:Contents "wikilink"). Again, welcome and have fun! [C-Otto](User:C-Otto "wikilink") 11:55, 14 May 2010 (UTC)
