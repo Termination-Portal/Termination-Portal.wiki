@@ -1,6 +1,4 @@
-**The Termination Portal is moving.** Editing has been disabled for everyone to avoid data loss.
-
-------------------------------------------------------------------------
+# Termination Portal
 
 Termination is a fundamental topic in computer science. While classical results state the undecidability of various termination problems, automated methods have successfully been developed that prove termination or non-termination in practical cases. Research in termination analysis offers many challenges both in theory (mathematical logic, proof theory) and practice (software development, formal methods).
 
